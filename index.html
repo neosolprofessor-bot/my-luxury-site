@@ -3,46 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Premium Invest | Grow Your Wealth</title>
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>Premium Invest | Safe Growth</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <style>
-        body { background-color: #020617; color: white; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; overflow-x: hidden; }
-        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(15px); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 24px; }
-        .gold-gradient { background: linear-gradient(90deg, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        .btn-gold { background: linear-gradient(45deg, #b38728, #fbf5b7); color: #020617; font-weight: bold; transition: 0.4s; }
-        .btn-gold:hover { transform: scale(1.05); box-shadow: 0 0 20px rgba(179, 135, 40, 0.5); }
+        body { background-color: #020617; color: white; font-family: 'Segoe UI', sans-serif; }
+        .gold-gradient { background: linear-gradient(90deg, #bf953f, #fcf6ba, #b38728); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 20px; }
     </style>
 </head>
 <body>
-
     <div class="min-h-screen flex flex-col items-center justify-center text-center px-6">
-        <h1 data-aos="zoom-in" class="text-5xl md:text-7xl font-black mb-4">
-            INVEST IN <br> <span class="gold-gradient text-6xl md:text-8xl">LUXURY</span>
-        </h1>
-        <p data-aos="fade-up" data-aos-delay="300" class="text-gray-400 text-lg md:text-xl max-w-xl mb-10">
-            আপনার স্বপ্নকে বাস্তবে রূপ দিতে আমাদের প্রিমিয়াম ইনভেস্টমেন্ট প্ল্যানে যোগ দিন। নিরাপদ এবং লাভজনক ভবিষ্যৎ।
-        </p>
-        <div data-aos="fade-up" data-aos-delay="600">
-            <button class="btn-gold px-12 py-4 rounded-full text-lg uppercase tracking-widest"<button onclick="location.href='dashboard.html'" class="btn-gold ...">শুরু করুন</button>
-        </div>
+        <h1 data-aos="zoom-in" class="text-5xl font-black mb-4 uppercase italic">Premium <span class="gold-gradient">Invest</span></h1>
+        <p class="text-gray-400 mb-8">নিরাপদ বিনিয়োগ, নিশ্চিত মুনাফা। আজই আপনার ভবিষ্যৎ গড়ুন।</p>
+        <button onclick="location.href='dashboard.html'" class="bg-gradient-to-r from-yellow-600 to-yellow-400 text-black font-bold px-10 py-4 rounded-full uppercase tracking-widest shadow-lg shadow-yellow-500/20">শুরু করুন</button>
     </div>
 
-    <div class="py-20 px-6">
-        <h2 data-aos="fade-right" class="text-3xl font-bold mb-12 text-center gold-gradient">আমাদের এক্সক্লুসিভ প্ল্যান</h2>
-        <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-            <div data-aos="fade-up" class="glass p-8 text-center">
-                <h3 class="text-xl font-semibold mb-2">Starter Plan</h3>
-                <div class="text-4xl font-bold mb-6 gold-gradient">১০% লাভ</div>
-                <p class="text-gray-400 mb-8">ন্যূনতম ইনভেস্টমেন্ট: $১০০</p>
-                <button class="w-full py-3 border border-yellow-700 rounded-xl hover:bg-yellow-700/20">সিলেক্ট করুন</button>
-            </div>
-        </div>
+    <div class="py-10 px-6 max-w-lg mx-auto glass mb-20">
+        <h3 class="text-xl font-bold mb-6 text-center gold-gradient">প্রফিট ক্যালকুলেটর</h3>
+        <input type="number" id="amount" placeholder="ইনভেস্ট পরিমাণ (USD)" class="w-full p-4 bg-gray-900 border border-gray-700 rounded-xl mb-4 outline-none">
+        <button onclick="calculate()" class="w-full bg-yellow-600 py-3 rounded-xl font-bold mb-4">হিসাব করুন</button>
+        <div id="result" class="hidden text-center p-4 bg-green-900/20 rounded-lg text-green-400 font-bold">আপনার ৩০ দিনের লাভ হবে: $<span id="profit">0</span></div>
     </div>
+
+    <a href="https://wa.me/YOUR_NUMBER" class="fixed bottom-6 right-6 bg-green-500 p-4 rounded-full shadow-2xl hover:scale-110 transition">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" class="w-8 h-8" alt="Support">
+    </a>
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
-        AOS.init({ duration: 1200, once: false });
+        AOS.init();
+        function calculate() {
+            let amt = document.getElementById('amount').value;
+            if(amt > 0) {
+                document.getElementById('result').classList.remove('hidden');
+                document.getElementById('profit').innerText = (amt * 0.15).toFixed(2); // ১৫% লাভ ধরা হয়েছে
+            }
+        }
     </script>
 </body>
 </html>
