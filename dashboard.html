@@ -3,23 +3,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dashboard | Premium Invest</title>
+    <title>User Dashboard</title>
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="bg-slate-950 text-white p-6">
-    <div class="max-w-md mx-auto bg-gray-900 rounded-3xl p-8 border border-yellow-600/30 shadow-2xl">
-        <h2 class="text-2xl font-bold text-yellow-500 mb-6">স্বাগতম, ইনভেস্টর!</h2>
-        <div class="space-y-4">
-            <div class="bg-gray-800 p-4 rounded-xl">
-                <p class="text-gray-400 text-sm">মোট ব্যালেন্স</p>
-                <h3 class="text-3xl font-bold">$৫,৪২০.০০</h3>
+<body class="bg-black text-white p-4">
+    <div class="max-w-md mx-auto">
+        <div class="flex justify-between items-center mb-8">
+            <div>
+                <p class="text-gray-500 text-sm italic">স্বাগতম,</p>
+                <h2 class="text-xl font-bold">ইনভেস্টর প্রো</h2>
             </div>
-            <div class="bg-gray-800 p-4 rounded-xl border-l-4 border-green-500">
-                <p class="text-gray-400 text-sm">আজকের প্রফিট</p>
-                <h3 class="text-2xl font-bold text-green-400">+$১৪২.৫০</h3>
+            <div class="h-12 w-12 bg-yellow-600 rounded-full flex items-center justify-center font-bold">IP</div>
+        </div>
+
+        <div class="bg-gradient-to-br from-gray-800 to-gray-950 p-6 rounded-[2rem] border border-yellow-600/20 mb-6 shadow-2xl">
+            <p class="text-gray-400">মোট ব্যালেন্স</p>
+            <h1 class="text-4xl font-black mt-2 mb-6 text-yellow-500">$৫,৪২০.৫০</h1>
+            <div class="flex gap-4">
+                <button class="flex-1 bg-white text-black py-3 rounded-xl font-bold">ডিপোজিট</button>
+                <button class="flex-1 bg-yellow-600 py-3 rounded-xl font-bold">উইথড্র</button>
             </div>
         </div>
-        <button onclick="location.href='index.html'" class="w-full mt-8 py-3 bg-red-500/20 text-red-400 rounded-xl">লগ আউট</button>
+
+        <h3 class="font-bold mb-4 text-gray-400 ml-2">পেমেন্ট মেথড</h3>
+        <div class="flex gap-4 mb-8">
+            <div class="flex-1 bg-gray-900 p-4 rounded-2xl border border-gray-800 text-center">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/b/b2/Binance_logo.png" class="h-6 mx-auto mb-2">
+                <p class="text-xs">USDT</p>
+            </div>
+            <div class="flex-1 bg-gray-900 p-4 rounded-2xl border border-gray-800 text-center">
+                <span class="text-pink-500 font-bold">bkash</span>
+                <p class="text-xs">বিকাশ</p>
+            </div>
+            <div class="flex-1 bg-gray-900 p-4 rounded-2xl border border-gray-800 text-center">
+                <span class="text-orange-500 font-bold">Nagad</span>
+                <p class="text-xs">নগদ</p>
+            </div>
+        </div>
+
+        <h3 class="font-bold mb-4 text-gray-400 ml-2">সাম্প্রতিক লেনদেন</h3>
+        <div class="space-y-3">
+            <div class="bg-gray-900/50 p-4 rounded-2xl flex justify-between items-center">
+                <div><p class="font-bold">রেফারেল বোনাস</p><p class="text-xs text-gray-500">মার্চ ২৮, ২০২৪</p></div>
+                <p class="text-green-500 font-bold">+$১০.০০</p>
+            </div>
+            <div class="bg-gray-900/50 p-4 rounded-2xl flex justify-between items-center">
+                <div><p class="font-bold">উইথড্র রিকোয়েস্ট</p><p class="text-xs text-gray-500">মার্চ ২৭, ২০২৪</p></div>
+                <p class="text-red-500 font-bold">-$৫০.০০</p>
+            </div>
+        </div>
+        
+        <button onclick="location.href='index.html'" class="w-full mt-10 py-3 text-gray-500">লগ আউট</button>
     </div>
 </body>
 </html>
